@@ -1,0 +1,173 @@
+{
+ "new": "qlora_v5_step216_fresh2_b1_zero_shot_bn",
+ "against": {
+  "baseline_fresh2_b1_zero_shot_bn": {
+   "strict": {
+    "question": {
+     "groups": 240,
+     "better": 36,
+     "worse": 18,
+     "p": 0.0198
+    },
+    "pair": {
+     "groups": 120,
+     "better": 25,
+     "worse": 13,
+     "p": 0.0563
+    },
+    "template": {
+     "groups": 20,
+     "better": 9,
+     "worse": 4,
+     "p": 0.1238
+    }
+   },
+   "tolerant": {
+    "question": {
+     "groups": 240,
+     "better": 24,
+     "worse": 34,
+     "p": 0.237
+    },
+    "pair": {
+     "groups": 120,
+     "better": 14,
+     "worse": 22,
+     "p": 0.3284
+    },
+    "template": {
+     "groups": 20,
+     "better": 7,
+     "worse": 6,
+     "p": 0.4248
+    }
+   }
+  },
+  "baseline_fresh2_b2_zero_shot_en": {
+   "strict": {
+    "question": {
+     "groups": 240,
+     "better": 42,
+     "worse": 18,
+     "p": 0.0027
+    },
+    "pair": {
+     "groups": 120,
+     "better": 34,
+     "worse": 11,
+     "p": 0.0083
+    },
+    "template": {
+     "groups": 20,
+     "better": 11,
+     "worse": 3,
+     "p": 0.045
+    }
+   },
+   "tolerant": {
+    "question": {
+     "groups": 240,
+     "better": 30,
+     "worse": 40,
+     "p": 0.282
+    },
+    "pair": {
+     "groups": 120,
+     "better": 26,
+     "worse": 27,
+     "p": 0.3498
+    },
+    "template": {
+     "groups": 20,
+     "better": 9,
+     "worse": 7,
+     "p": 0.506
+    }
+   }
+  },
+  "baseline_fresh2_b3_three_shot_bn": {
+   "strict": {
+    "question": {
+     "groups": 240,
+     "better": 41,
+     "worse": 22,
+     "p": 0.0226
+    },
+    "pair": {
+     "groups": 120,
+     "better": 32,
+     "worse": 14,
+     "p": 0.0583
+    },
+    "template": {
+     "groups": 20,
+     "better": 11,
+     "worse": 4,
+     "p": 0.1913
+    }
+   },
+   "tolerant": {
+    "question": {
+     "groups": 240,
+     "better": 32,
+     "worse": 33,
+     "p": 1.0
+    },
+    "pair": {
+     "groups": 120,
+     "better": 24,
+     "worse": 22,
+     "p": 1.0
+    },
+    "template": {
+     "groups": 20,
+     "better": 9,
+     "worse": 6,
+     "p": 1.0
+    }
+   }
+  },
+  "baseline_fresh2_b4_three_shot_steps_bn": {
+   "strict": {
+    "question": {
+     "groups": 240,
+     "better": 47,
+     "worse": 20,
+     "p": 0.0013
+    },
+    "pair": {
+     "groups": 120,
+     "better": 35,
+     "worse": 14,
+     "p": 0.0057
+    },
+    "template": {
+     "groups": 20,
+     "better": 12,
+     "worse": 4,
+     "p": 0.0609
+    }
+   },
+   "tolerant": {
+    "question": {
+     "groups": 240,
+     "better": 30,
+     "worse": 30,
+     "p": 1.0
+    },
+    "pair": {
+     "groups": 120,
+     "better": 23,
+     "worse": 21,
+     "p": 1.0
+    },
+    "template": {
+     "groups": 20,
+     "better": 10,
+     "worse": 6,
+     "p": 1.0
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,26 @@
+# Model weights and training outputs
+models/
+outputs/
+*.safetensors
+*.gguf
+
+# Externally downloaded data
+data/raw/
+
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# Unsloth build cache
+unsloth_compiled_cache/
+
+# Working files, kept on the computer only
+data/benchmark/ai_review/
+data/benchmark/ai_review_2/
+data/samples*.md
+results/trial_*.json

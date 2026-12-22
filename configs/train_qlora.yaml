@@ -1,0 +1,27 @@
+# QLoRA settings for src/train.py
+model: unsloth/Qwen3-8B-unsloth-bnb-4bit
+seed: 3407
+
+# Longest question + solution allowed. Training stops with an error if a row is
+# longer, so solutions are never cut off silently. Longest: train 993, val 1154.
+max_seq_length: 1280
+
+# LoRA: the small set of new weights that we train
+lora_r: 16
+lora_alpha: 16
+lora_dropout: 0
+target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+
+# Weights are updated once per batch_size * grad_accumulation = 16 examples
+batch_size: 2
+grad_accumulation: 8
+epochs: 2
+learning_rate: 2.0e-4
+lr_schedule: linear
+warmup_fraction: 0.05
+weight_decay: 0.01
+
+# In update steps. 5,000 rows / 16 = 313 steps per epoch.
+log_every: 5
+eval_every: 125
+save_every: 125

@@ -1,0 +1,187 @@
+{
+ "not_compared": [
+  "ms_savings_goal"
+ ],
+ "same_formula": {
+  "val": {
+   "si_rate": [
+    "ms_salary_from_savings",
+    "si_principal"
+   ],
+   "profit_selling_price": [
+    "pc_increase",
+    "vat_total"
+   ],
+   "vat_quantity": [
+    "cur_import_duty",
+    "cur_remittance_bonus",
+    "emi_late_fee"
+   ]
+  },
+  "test": {
+   "cur_cross": [
+    "cur_shared"
+   ],
+   "discount_one_of_two": [
+    "discount_then_delivery"
+   ],
+   "pc_up_then_down": [
+    "ms_discount_vat"
+   ],
+   "si_time": [
+    "ms_salary_from_savings",
+    "si_principal"
+   ],
+   "si_two_deposits": [
+    "si_rate_changes"
+   ],
+   "profit_bulk": [
+    "profit_some_spoiled"
+   ],
+   "vat_change_back": [
+    "vat_compare_shops"
+   ]
+  },
+  "fresh": {
+   "vat_yearly_on_bill": [
+    "si_interest"
+   ],
+   "discount_second_item": [
+    "pc_increase",
+    "vat_total"
+   ],
+   "discount_capped": [
+    "discount_final",
+    "pc_decrease",
+    "pc_target_left"
+   ],
+   "pc_raise_then_fund": [
+    "ms_discount_vat"
+   ],
+   "cur_cheaper_abroad": [
+    "cur_taka_left"
+   ]
+  },
+  "fresh2": {
+   "vat_exempt_goods": [
+    "pc_basic_and_allowance",
+    "vat_then_delivery"
+   ],
+   "vat_advance_share": [
+    "ms_discount_vat"
+   ],
+   "pc_two_costs_rise": [
+    "vat_two_rates"
+   ],
+   "dps_then_fixed_deposit": [
+    "dps_loan_limit"
+   ]
+  }
+ },
+ "final_test": {
+  "untrained": "baseline_fresh2_b1_zero_shot_bn",
+  "fine_tuned": "qlora_v5_step216_fresh2_b1_zero_shot_bn",
+  "same_formula_as_training": {
+   "questions": 48,
+   "strict": {
+    "untrained": 33,
+    "fine_tuned": 33,
+    "tests": {
+     "question": {
+      "groups": 48,
+      "better": 3,
+      "worse": 3,
+      "p": 1.0
+     },
+     "pair": {
+      "groups": 24,
+      "better": 3,
+      "worse": 2,
+      "p": 1.0
+     },
+     "template": {
+      "groups": 4,
+      "better": 2,
+      "worse": 1,
+      "p": 1.0
+     }
+    }
+   },
+   "tolerant": {
+    "untrained": 44,
+    "fine_tuned": 35,
+    "tests": {
+     "question": {
+      "groups": 48,
+      "better": 1,
+      "worse": 10,
+      "p": 0.0117
+     },
+     "pair": {
+      "groups": 24,
+      "better": 0,
+      "worse": 5,
+      "p": 0.0625
+     },
+     "template": {
+      "groups": 4,
+      "better": 0,
+      "worse": 2,
+      "p": 0.5
+     }
+    }
+   }
+  },
+  "formula_not_in_training": {
+   "questions": 192,
+   "strict": {
+    "untrained": 106,
+    "fine_tuned": 124,
+    "tests": {
+     "question": {
+      "groups": 192,
+      "better": 33,
+      "worse": 15,
+      "p": 0.0133
+     },
+     "pair": {
+      "groups": 96,
+      "better": 22,
+      "worse": 11,
+      "p": 0.0438
+     },
+     "template": {
+      "groups": 16,
+      "better": 7,
+      "worse": 3,
+      "p": 0.1152
+     }
+    }
+   },
+   "tolerant": {
+    "untrained": 139,
+    "fine_tuned": 138,
+    "tests": {
+     "question": {
+      "groups": 192,
+      "better": 23,
+      "worse": 24,
+      "p": 1.0
+     },
+     "pair": {
+      "groups": 96,
+      "better": 14,
+      "worse": 17,
+      "p": 1.0
+     },
+     "template": {
+      "groups": 16,
+      "better": 7,
+      "worse": 4,
+      "p": 1.0
+     }
+    }
+   }
+  }
+ }
+}
