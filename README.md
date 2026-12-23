@@ -1,5 +1,7 @@
 # Bangla financial maths with a fine-tuned 8B model
 
+**On Hugging Face:** [🤗 trained model](https://huggingface.co/Itadakimashu/qwen3-8b-bangla-financial-maths-lora) · [🤗 dataset](https://huggingface.co/datasets/Itadakimashu/bangla-financial-maths)
+
 Qwen3-8B, fine-tuned with QLoRA on one 16 GB graphics card to answer Bangla financial word problems with
 the exact number.
 
@@ -8,9 +10,6 @@ not trained on. The gain is likely but not proven, and answers within 1% did not
 ([how sure are we?](#how-sure-are-we)).
 
 ![Exactly right and within 1%, for four untrained prompts and the fine-tuned model](results/chart_overall.png)
-
-The [trained model](https://huggingface.co/Itadakimashu/qwen3-8b-bangla-financial-maths-lora) and the
-[questions](https://huggingface.co/datasets/Itadakimashu/bangla-financial-maths) are on Hugging Face.
 
 ## The problem
 
