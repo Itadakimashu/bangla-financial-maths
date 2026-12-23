@@ -40,9 +40,16 @@ within 0.01 of the correct answer.
 | Untrained, 3 examples with long sums shown step by step | 54.2% | 72.1% |
 | **This adapter, Bangla prompt** | **65.4%** | 72.1% |
 
+![Exactly right and within 1%, for four untrained prompts and this adapter](https://huggingface.co/Itadakimashu/qwen3-8b-bangla-financial-maths-lora/resolve/main/charts/chart_overall.png)
+
 The gain is likely but not proven. Against the best untrained prompt, p = 0.020 when each question is counted
 separately. The questions are 120 problems, each in Bangla and in Western digits. Counting the two copies as
 one gives p = 0.056. Answers within 1% did not improve.
+
+The biggest gains are in compound interest, currency and simple interest. Percent change and profit and loss got
+worse. Each topic has only 24 questions, so small differences may be chance.
+
+![Exactly right by topic, untrained model and this adapter](https://huggingface.co/Itadakimashu/qwen3-8b-bangla-financial-maths-lora/resolve/main/charts/chart_by_topic.png)
 
 ## How to use it
 
